@@ -58,5 +58,7 @@ Topic: **Photography + Videography**
 
 
 ## Part B: possible future technology
-* Idea
-  * Detail
+* Command Camera
+  * Can be controlled by your voice
+  * If stolen, it'll be alerted and contacts authorities
+  * Can be tracked
