@@ -68,3 +68,7 @@ Topic: **Photography + Videography**
     * can be used anywhere
     * doesn't need outlets
 
+  * Automatic lens cleaner
+    * detects when lens are dirty
+    * will send constant reminders to clean
+    * middle of photo shoots, it'll clean itself for you
