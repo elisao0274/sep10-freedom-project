@@ -62,3 +62,9 @@ Topic: **Photography + Videography**
   * Can be controlled by your voice
   * If stolen, it'll be alerted and contacts authorities
   * Can be tracked
+
+ * Fast charger
+    * charges camera equipment in less than an hour 
+    * can be used anywhere
+    * doesn't need outlets
+
