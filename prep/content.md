@@ -63,10 +63,10 @@ Topic: **Photography + Videography**
   * If stolen, it'll be alerted and contacts authorities
   * Can be tracked
 
- * Fast charger
-    * charges camera equipment in less than an hour 
-    * can be used anywhere
-    * doesn't need outlets
+ * Auto-Drone 
+    * available anywhere  
+    * can be controlled with a controller, needs professional training
+    * can be used for far away shots 
 
   * Automatic lens cleaner
     * detects when lens are dirty
