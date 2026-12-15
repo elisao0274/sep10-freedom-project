@@ -1,5 +1,5 @@
 # Content
-Topic: **Photography + Videography**
+Topic: **Photography**
 
 ## Overview/Introduction/Context
 * What are the current hardware and software the photography industry uses
