@@ -76,5 +76,4 @@ Topic: **Photography**
     * will send constant reminders to clean
     * middle of photo shoots, it'll clean itself for you
    
-    <img src="https://www.satisloh.com/fileadmin/user_upload/Images/01_Ophthalmic/01_Products/04_Cleaning/Satisloh_Ultrasonic_Lens_Cleaning_01.jpg" alt="Ophthalmic lens cleaning removes residues from lenses prior coating |  Satisloh"/><img width="1280" height="854" alt="image" src="https://github.com/user-attachments/assets/8d3feaa3-c931-4675-bca1-8c53cbf7d233" />
-
+  <img src="https://m.media-amazon.com/images/I/510MgaifqkL._AC_UF894,1000_QL80_.jpg" alt="Amazon.com : 1080p HD 60FPS Electric Focus Underwater Viewing Camera with Lens  Cleaning Brush for Aquaculture, Marine IP Monitoring Camera with 32ft Cable  : Electronics"/>
