@@ -75,3 +75,6 @@ Topic: **Photography**
     * detects when lens are dirty
     * will send constant reminders to clean
     * middle of photo shoots, it'll clean itself for you
+   
+    <img src="https://www.satisloh.com/fileadmin/user_upload/Images/01_Ophthalmic/01_Products/04_Cleaning/Satisloh_Ultrasonic_Lens_Cleaning_01.jpg" alt="Ophthalmic lens cleaning removes residues from lenses prior coating |  Satisloh"/><img width="1280" height="854" alt="image" src="https://github.com/user-attachments/assets/8d3feaa3-c931-4675-bca1-8c53cbf7d233" />
+
