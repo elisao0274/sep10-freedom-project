@@ -62,7 +62,7 @@ Topic: **Photography**
   * Can be controlled by your voice
   * If stolen, it'll be alerted and contacts authorities
   * Can be tracked
-  <img src="<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTfsi8hiu_imk6ocGpWBLojpTmU9SnLx8jrA_p6DLccg&amp;s=10" alt="Browning Command Ops"/>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTfsi8hiu_imk6ocGpWBLojpTmU9SnLx8jrA_p6DLccg&amp;s=10" alt="Browning Command Ops"/>
 
 
  * Auto-Drone 
